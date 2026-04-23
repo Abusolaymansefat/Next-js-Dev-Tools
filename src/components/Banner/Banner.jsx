@@ -12,6 +12,8 @@ const Banner = () => {
             const password = prompt("Enter the password to share Dav-Tools;");
             if(password === "1234"){
                   console.log(router)
+
+                  router.push("/dashboard")
             }
 
             // alert('share button clicked');
