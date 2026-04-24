@@ -3,8 +3,8 @@ import React from 'react';
 
 const Login = () => {
       return (
-            <div >
-                  <Title> Welcome to the Login Page</Title>
+            <div>
+                  <Title>welcome to Login page </Title>
             </div>
       );
 };

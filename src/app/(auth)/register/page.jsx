@@ -4,7 +4,7 @@ import React from 'react';
 const Register = () => {
       return (
             <div>
-             <Title>Welcome to the Register page.</Title>
+                  <Title> welcome to Register page </Title>
             </div>
       );
 };
